@@ -18,6 +18,8 @@ jobs:
           cache: true
       - name: Create Flutter project
         run: flutter create --platforms=android --project-name tribes --org com.tribes .
+      - name: Add packages
+        run: flutter pub add image_picker shared_preferences path_provider
       - name: Use my main.dart
         run: cp main.dart lib/main.dart
       - name: Add images if assets folder exists
